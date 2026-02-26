@@ -1,1 +1,1 @@
-console.log("Hello World!"); // digita nel terminale 'node server.js' oppure 'npm run start'
+console.log("Hello Boolean!"); // digita nel terminale 'npm run watch' e dopo cambia il testo del console.log
