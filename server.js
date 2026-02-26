@@ -1,1 +1,7 @@
-console.log("Hello Boolean!"); // digita nel terminale 'npm run watch' e dopo cambia il testo del console.log
+console.log("------------");
+
+console.log("Hello World!");
+
+console.log(process.argv[2]); // digita: npm run watch "Im Manuel, a <Boolean /> Student!"
+
+console.log("---------------------------------");
